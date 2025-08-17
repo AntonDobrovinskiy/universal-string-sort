@@ -1,0 +1,20 @@
+{
+  "name": "universal-string-sort",
+  "version": "1.0.1",
+  "description": "Universal string sorting with locale support, numbers, case, diacritics, and punctuation handling.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "sort",
+    "string",
+    "unicode",
+    "locale",
+    "icu",
+    "collator"
+  ],
+  "author": "Anton Dobrovinskiy ",
+  "license": "MIT"
+}
